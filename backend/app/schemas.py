@@ -35,6 +35,7 @@ class UserUpdate(BaseModel):
     shift_id: Optional[int] = None  # NEW FIELD
     avatar_url: Optional[str] = None
     is_active: Optional[bool] = None
+    role: Optional[RoleEnum] = None
     
     model_config = ConfigDict(from_attributes=True)
 
